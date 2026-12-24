@@ -30,13 +30,13 @@ The [skill file](skills/video-to-after-effects/SKILL.md) holds the full study me
 As an agent skill, with the [skills CLI](https://skills.sh):
 
 ```bash
-npx skills add sagarmohansingh02-cloud/video-to-after-effects
+npx skills add Sagarmohann/video-to-after-effects
 ```
 
 Or clone it and use the script directly:
 
 ```bash
-git clone https://github.com/sagarmohansingh02-cloud/video-to-after-effects
+git clone https://github.com/Sagarmohann/video-to-after-effects
 ```
 
 It needs Python 3.9+, `numpy` (`pip install numpy`) and [ffmpeg](https://ffmpeg.org) on your PATH.
