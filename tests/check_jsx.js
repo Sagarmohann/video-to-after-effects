@@ -1,0 +1,11 @@
+const { runScript } = require("./mock_ae.js"), assert = require("assert");
+const r = runScript(process.argv[2]), comp = r.comps[0], card = comp.list.find(l => l.name === "card");
+const T = card.property("ADBE Transform Group");
+const times = JSON.parse(process.argv[3]), want = JSON.parse(process.argv[4]);
+let worst = 0;
+times.forEach((t, i) => { worst = Math.max(worst, Math.abs(T.property("ADBE Position").at(t)[0] - want[i])); });
+assert(worst < 4, "position is off by " + worst);
+assert.equal(comp.markerProperty.numKeys, 1);
+assert.equal(comp.list.length, 3);
+assert.deepEqual(r.alerts, []);
+console.log("ok: rebuilt position stays within " + worst.toFixed(1) + " px of the original over a 900 px move");
