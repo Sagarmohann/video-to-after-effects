@@ -55,6 +55,10 @@ Only study videos you have the right to use.
 python3 tests/test_v2ae.py    # also needs Node.js
 ```
 
+## Credits
+
+The approach of finding the cuts, studying consecutive frames and then rebuilding is shared with [reverse-any-video](https://github.com/heygen-com/hyperframes/tree/main/skills/reverse-any-video) by HeyGen, which rebuilds a video as a HyperFrames project. video-to-after-effects is a separate tool with its own code, and it builds After Effects comps. It is not affiliated with HeyGen or Adobe.
+
 ## License
 
 [MIT](LICENSE)
